@@ -32,9 +32,6 @@ npm run preview
 ```
 
 ## Deploy
-
-The GitHub Actions workflow builds the app and publishes it to GitHub Pages. After the first successful deployment, the judges' link is:
-
 **https://soumyaBadiger-16.github.io/casualtwin-x/**
 
 If Pages has not been enabled for the repository, open **Settings → Pages** and set the build and deployment source to **GitHub Actions**. Subsequent pushes to `main` publish automatically.

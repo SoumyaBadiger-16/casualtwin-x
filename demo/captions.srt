@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:13,000
+Meet Fixwize: a causal maintenance workspace that helps teams move from a warning signal to an action they can explain.
+
+2
+00:00:13,000 --> 00:00:28,000
+The digital twin brings asset health, operating conditions, and failure risk into one live view. Here, risk climbs as cooling flow falls.
+
+3
+00:00:28,000 --> 00:00:43,000
+Incident Investigation compares competing explanations. The auxiliary sensor ranks first in a conventional model, but barely changes risk when tested.
+
+4
+00:00:43,000 --> 00:00:58,000
+The causal graph shows how conditions connect to failure risk. Graph surgery tests interventions and reveals the downstream causal path.
+
+5
+00:00:58,000 --> 00:01:13,000
+When evidence is uncertain, the Experiment Lab proposes a paired-seed virtual experiment, with placebo and trap controls.
+
+6
+00:01:13,000 --> 00:01:29,000
+The What-if Simulator compares factual and counterfactual runs on the same noise seed. Test a cooling command and watch predicted risk move.
+
+7
+00:01:29,000 --> 00:01:43,000
+The Action Optimizer searches for the smallest safe intervention, balancing risk reduction against operating cost.
+
+8
+00:01:43,000 --> 00:01:59,000
+The Evidence Report runs falsification checks and supports outcome logging and PDF export. Fixwize makes each step inspectable and ready for human review.

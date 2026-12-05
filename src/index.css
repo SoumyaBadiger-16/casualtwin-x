@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  --bg-0: #060B16;
+  --bg-1: #0B1220;
+  --bg-2: #111B2E;
+  --border-1: #1E2B45;
+  --text-1: #E6EDF7;
+  --text-2: #9FB0CC;
+  --text-3: #62748F;
+  --accent-cyan: #22D3EE;
+  --accent-emerald: #34D399;
+  --accent-amber: #FBBF24;
+  --accent-rose: #FB7185;
+  --accent-indigo: #818CF8;
+  --accent-violet: #A78BFA;
+}
+
+html.light {
+  --bg-0: #F4F7FB;
+  --bg-1: #FFFFFF;
+  --bg-2: #F8FAFC;
+  --border-1: #D6E0EE;
+  --text-1: #0F172A;
+  --text-2: #475569;
+  --text-3: #64748B;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--bg-0);
+  color: var(--text-1);
+  overflow-x: hidden;
+}
+
+.font-mono,
+.tabular-nums {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+body.presenter-mode {
+  font-size: 115%;
+}
+
+.ct-card {
+  background-color: var(--bg-2);
+  border: 1px solid var(--border-1);
+  border-radius: 12px;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.04), 0 8px 24px -12px rgba(2, 6, 23, 0.6);
+}
+
+.ct-panel {
+  background-color: var(--bg-1);
+  border-color: var(--border-1);
+}
+
+@keyframes alertPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(251, 113, 133, 0.35), inset 0 0 12px rgba(251, 113, 133, 0.08);
+  }
+  50% {
+    box-shadow: 0 0 20px 2px rgba(251, 113, 133, 0.25), inset 0 0 18px rgba(251, 113, 133, 0.14);
+  }
+}
+
+.animate-alert-pulse {
+  animation: alertPulse 1.6s ease-in-out infinite;
+}
+
+@keyframes flowDash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.animate-flow-dash {
+  animation: flowDash 0.9s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-alert-pulse,
+  .animate-flow-dash,
+  .animate-pulse,
+  .animate-spin {
+    animation: none !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(98, 116, 143, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(98, 116, 143, 0.6);
+}
+
+.react-flow__attribution {
+  display: none !important;
+}
+.react-flow__controls button {
+  background-color: var(--bg-2) !important;
+  border-color: var(--border-1) !important;
+  color: var(--text-2) !important;
+}
+.react-flow__controls button:hover {
+  background-color: #18253E !important;
+  color: var(--text-1) !important;
+}
